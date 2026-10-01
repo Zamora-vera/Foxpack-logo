@@ -1,4 +1,3 @@
-import { FoxPackBrand } from "./FoxPackBrand";
 import { StoreCard } from "./StoreCard";
 import { APP_STORE_URL, PLAY_STORE_URL, type Platform, isInAppBrowser } from "../lib/device";
 
@@ -9,8 +8,6 @@ type DesktopPanelProps = {
 
 export const DesktopPanel = ({ onDemo, autoPlatform }: DesktopPanelProps) => (
   <div className="flex min-h-screen flex-col items-center justify-center px-6 py-14">
-    <FoxPackBrand size={54} variant="dark" className="mb-8" />
-
     <h1 className="max-w-lg text-center text-3xl font-bold tracking-tight text-white sm:text-4xl">
       Descarga FoxPack en tu teléfono
     </h1>
