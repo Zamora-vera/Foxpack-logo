@@ -2,7 +2,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import path from "path";
-import doableSourceAnnotations from "./.morf/vite-plugin-source-annotations.js";
+import morfSourceAnnotations from "./.morf/vite-plugin-source-annotations.js";
 
 
 // HMR is configured by the platform — do not set server.hmr here.
@@ -10,7 +10,7 @@ import doableSourceAnnotations from "./.morf/vite-plugin-source-annotations.js";
 // forces the correct HMR transport. Any server.hmr set here is overridden.
 export default defineConfig({
   plugins: [
-    doableSourceAnnotations(),react(), tailwindcss()],
+    morfSourceAnnotations(),react(), tailwindcss()],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
